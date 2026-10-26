@@ -1,12 +1,22 @@
 {
   "url": "http://127.0.0.1:8779/",
-  "checkedAtUtc": "2026-09-25T04:49:37+00:00",
+  "checkedAtUtc": "2026-10-26T04:53:02+00:00",
   "source": "https://tradereport.moc.go.th/th/stat/reporthscodeexport01",
-  "latestPeriod": "2026-08",
+  "sourceFetchedAtUtc": "2026-10-26T04:51:31+00:00",
+  "latestPeriod": "2026-09",
+  "dataValidation": {
+    "monthsFetched": 69,
+    "expectedMonths": 69,
+    "worldSummaryRows": 69,
+    "countryRows": 3130,
+    "maxAbsValueDiff": 0.0,
+    "maxAbsQuantityDiff": 0.0,
+    "missingContinentCountryIds": []
+  },
   "screenshots": {
     "desktop": {
       "file": "dashboard-desktop-1440x1200.png",
-      "bytes": 209010,
+      "bytes": 208642,
       "viewport": {
         "width": 1440,
         "height": 1200
@@ -14,7 +24,7 @@
     },
     "mobile": {
       "file": "dashboard-mobile-390x1600.png",
-      "bytes": 164652,
+      "bytes": 163053,
       "viewport": {
         "width": 390,
         "height": 1600
@@ -26,12 +36,10 @@
       "monthly": {
         "title": "HS 081060 Export Dashboard",
         "heading": "ทุเรียน HS 081060",
-        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-08\nlatest source month: ส.ค. 2569",
-        "latestAugustVisible": true,
-        "augustValueVisible": true,
+        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
         "horizontalOverflow": false,
         "kpiCount": 6,
-        "tableRows": 68,
+        "tableRows": 69,
         "chartCount": 2,
         "charts": [
           {
@@ -43,7 +51,7 @@
               "พ.ค. 2567",
               "มี.ค. 2568",
               "ม.ค. 2569",
-              "ส.ค. 2569"
+              "ก.ย. 2569"
             ],
             "overlaps": [],
             "clipped": []
@@ -57,12 +65,15 @@
               "พ.ค. 2567",
               "มี.ค. 2568",
               "ม.ค. 2569",
-              "ส.ค. 2569"
+              "ก.ย. 2569"
             ],
             "overlaps": [],
             "clipped": []
           }
-        ]
+        ],
+        "latestSeptemberVisible": true,
+        "septemberValueVisible": true,
+        "septemberQuantityVisible": true
       },
       "chartClick": {
         "selectedCount": 1,
@@ -84,9 +95,7 @@
         "quarter": {
           "title": "HS 081060 Export Dashboard",
           "heading": "ทุเรียน HS 081060",
-          "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-08\nlatest source month: ส.ค. 2569",
-          "latestAugustVisible": true,
-          "augustValueVisible": false,
+          "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
           "horizontalOverflow": false,
           "kpiCount": 6,
           "tableRows": 23,
@@ -118,14 +127,15 @@
               "overlaps": [],
               "clipped": []
             }
-          ]
+          ],
+          "latestSeptemberVisible": true,
+          "septemberValueVisible": false,
+          "septemberQuantityVisible": false
         },
         "year": {
           "title": "HS 081060 Export Dashboard",
           "heading": "ทุเรียน HS 081060",
-          "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-08\nlatest source month: ส.ค. 2569",
-          "latestAugustVisible": true,
-          "augustValueVisible": false,
+          "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
           "horizontalOverflow": false,
           "kpiCount": 6,
           "tableRows": 6,
@@ -155,15 +165,58 @@
               "overlaps": [],
               "clipped": []
             }
-          ]
+          ],
+          "latestSeptemberVisible": true,
+          "septemberValueVisible": false,
+          "septemberQuantityVisible": false
         }
+      },
+      "quantity": {
+        "title": "HS 081060 Export Dashboard",
+        "heading": "ทุเรียน HS 081060",
+        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
+        "horizontalOverflow": false,
+        "kpiCount": 6,
+        "tableRows": 69,
+        "chartCount": 2,
+        "charts": [
+          {
+            "labels": [
+              "ม.ค. 2564",
+              "พ.ย. 2564",
+              "ก.ย. 2565",
+              "ก.ค. 2566",
+              "พ.ค. 2567",
+              "มี.ค. 2568",
+              "ม.ค. 2569",
+              "ก.ย. 2569"
+            ],
+            "overlaps": [],
+            "clipped": []
+          },
+          {
+            "labels": [
+              "ม.ค. 2564",
+              "พ.ย. 2564",
+              "ก.ย. 2565",
+              "ก.ค. 2566",
+              "พ.ค. 2567",
+              "มี.ค. 2568",
+              "ม.ค. 2569",
+              "ก.ย. 2569"
+            ],
+            "overlaps": [],
+            "clipped": []
+          }
+        ],
+        "latestSeptemberVisible": true,
+        "septemberValueVisible": true,
+        "septemberQuantityVisible": true
       },
       "country": {
         "title": "HS 081060 Export Dashboard",
         "heading": "ทุเรียน HS 081060",
-        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-08\nlatest source month: ส.ค. 2569",
-        "latestAugustVisible": true,
-        "augustValueVisible": false,
+        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
         "horizontalOverflow": false,
         "kpiCount": 6,
         "tableRows": 100,
@@ -178,7 +231,7 @@
               "พ.ค. 2567",
               "มี.ค. 2568",
               "ม.ค. 2569",
-              "ส.ค. 2569"
+              "ก.ย. 2569"
             ],
             "overlaps": [],
             "clipped": []
@@ -192,12 +245,57 @@
               "พ.ค. 2567",
               "มี.ค. 2568",
               "ม.ค. 2569",
-              "ส.ค. 2569"
+              "ก.ย. 2569"
             ],
             "overlaps": [],
             "clipped": []
           }
-        ]
+        ],
+        "latestSeptemberVisible": true,
+        "septemberValueVisible": false,
+        "septemberQuantityVisible": false
+      },
+      "continent": {
+        "title": "HS 081060 Export Dashboard",
+        "heading": "ทุเรียน HS 081060",
+        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
+        "horizontalOverflow": false,
+        "kpiCount": 6,
+        "tableRows": 100,
+        "chartCount": 2,
+        "charts": [
+          {
+            "labels": [
+              "ม.ค. 2564",
+              "พ.ย. 2564",
+              "ก.ย. 2565",
+              "ก.ค. 2566",
+              "พ.ค. 2567",
+              "มี.ค. 2568",
+              "ม.ค. 2569",
+              "ก.ย. 2569"
+            ],
+            "overlaps": [],
+            "clipped": []
+          },
+          {
+            "labels": [
+              "ม.ค. 2564",
+              "พ.ย. 2564",
+              "ก.ย. 2565",
+              "ก.ค. 2566",
+              "พ.ค. 2567",
+              "มี.ค. 2568",
+              "ม.ค. 2569",
+              "ก.ย. 2569"
+            ],
+            "overlaps": [],
+            "clipped": []
+          }
+        ],
+        "latestSeptemberVisible": true,
+        "septemberValueVisible": false,
+        "septemberQuantityVisible": false
       },
       "selectedCountries": 10,
       "pageErrors": []
@@ -206,12 +304,10 @@
       "monthly": {
         "title": "HS 081060 Export Dashboard",
         "heading": "ทุเรียน HS 081060",
-        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-08\nlatest source month: ส.ค. 2569",
-        "latestAugustVisible": true,
-        "augustValueVisible": true,
+        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
         "horizontalOverflow": false,
         "kpiCount": 6,
-        "tableRows": 68,
+        "tableRows": 69,
         "chartCount": 2,
         "charts": [
           {
@@ -223,7 +319,7 @@
               "พ.ค. 2567",
               "มี.ค. 2568",
               "ม.ค. 2569",
-              "ส.ค. 2569"
+              "ก.ย. 2569"
             ],
             "overlaps": [],
             "clipped": []
@@ -237,12 +333,15 @@
               "พ.ค. 2567",
               "มี.ค. 2568",
               "ม.ค. 2569",
-              "ส.ค. 2569"
+              "ก.ย. 2569"
             ],
             "overlaps": [],
             "clipped": []
           }
-        ]
+        ],
+        "latestSeptemberVisible": true,
+        "septemberValueVisible": true,
+        "septemberQuantityVisible": true
       },
       "chartClick": {
         "selectedCount": 1,
@@ -264,9 +363,7 @@
         "quarter": {
           "title": "HS 081060 Export Dashboard",
           "heading": "ทุเรียน HS 081060",
-          "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-08\nlatest source month: ส.ค. 2569",
-          "latestAugustVisible": true,
-          "augustValueVisible": false,
+          "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
           "horizontalOverflow": false,
           "kpiCount": 6,
           "tableRows": 23,
@@ -298,14 +395,15 @@
               "overlaps": [],
               "clipped": []
             }
-          ]
+          ],
+          "latestSeptemberVisible": true,
+          "septemberValueVisible": false,
+          "septemberQuantityVisible": false
         },
         "year": {
           "title": "HS 081060 Export Dashboard",
           "heading": "ทุเรียน HS 081060",
-          "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-08\nlatest source month: ส.ค. 2569",
-          "latestAugustVisible": true,
-          "augustValueVisible": false,
+          "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
           "horizontalOverflow": false,
           "kpiCount": 6,
           "tableRows": 6,
@@ -335,15 +433,58 @@
               "overlaps": [],
               "clipped": []
             }
-          ]
+          ],
+          "latestSeptemberVisible": true,
+          "septemberValueVisible": false,
+          "septemberQuantityVisible": false
         }
+      },
+      "quantity": {
+        "title": "HS 081060 Export Dashboard",
+        "heading": "ทุเรียน HS 081060",
+        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
+        "horizontalOverflow": false,
+        "kpiCount": 6,
+        "tableRows": 69,
+        "chartCount": 2,
+        "charts": [
+          {
+            "labels": [
+              "ม.ค. 2564",
+              "พ.ย. 2564",
+              "ก.ย. 2565",
+              "ก.ค. 2566",
+              "พ.ค. 2567",
+              "มี.ค. 2568",
+              "ม.ค. 2569",
+              "ก.ย. 2569"
+            ],
+            "overlaps": [],
+            "clipped": []
+          },
+          {
+            "labels": [
+              "ม.ค. 2564",
+              "พ.ย. 2564",
+              "ก.ย. 2565",
+              "ก.ค. 2566",
+              "พ.ค. 2567",
+              "มี.ค. 2568",
+              "ม.ค. 2569",
+              "ก.ย. 2569"
+            ],
+            "overlaps": [],
+            "clipped": []
+          }
+        ],
+        "latestSeptemberVisible": true,
+        "septemberValueVisible": true,
+        "septemberQuantityVisible": true
       },
       "country": {
         "title": "HS 081060 Export Dashboard",
         "heading": "ทุเรียน HS 081060",
-        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-08\nlatest source month: ส.ค. 2569",
-        "latestAugustVisible": true,
-        "augustValueVisible": false,
+        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
         "horizontalOverflow": false,
         "kpiCount": 6,
         "tableRows": 100,
@@ -358,7 +499,7 @@
               "พ.ค. 2567",
               "มี.ค. 2568",
               "ม.ค. 2569",
-              "ส.ค. 2569"
+              "ก.ย. 2569"
             ],
             "overlaps": [],
             "clipped": []
@@ -372,16 +513,61 @@
               "พ.ค. 2567",
               "มี.ค. 2568",
               "ม.ค. 2569",
-              "ส.ค. 2569"
+              "ก.ย. 2569"
             ],
             "overlaps": [],
             "clipped": []
           }
-        ]
+        ],
+        "latestSeptemberVisible": true,
+        "septemberValueVisible": false,
+        "septemberQuantityVisible": false
+      },
+      "continent": {
+        "title": "HS 081060 Export Dashboard",
+        "heading": "ทุเรียน HS 081060",
+        "coverage": "081060 : ทุเรียน | 2021-01 ถึง 2026-09\nlatest source month: ก.ย. 2569",
+        "horizontalOverflow": false,
+        "kpiCount": 6,
+        "tableRows": 100,
+        "chartCount": 2,
+        "charts": [
+          {
+            "labels": [
+              "ม.ค. 2564",
+              "พ.ย. 2564",
+              "ก.ย. 2565",
+              "ก.ค. 2566",
+              "พ.ค. 2567",
+              "มี.ค. 2568",
+              "ม.ค. 2569",
+              "ก.ย. 2569"
+            ],
+            "overlaps": [],
+            "clipped": []
+          },
+          {
+            "labels": [
+              "ม.ค. 2564",
+              "พ.ย. 2564",
+              "ก.ย. 2565",
+              "ก.ค. 2566",
+              "พ.ค. 2567",
+              "มี.ค. 2568",
+              "ม.ค. 2569",
+              "ก.ย. 2569"
+            ],
+            "overlaps": [],
+            "clipped": []
+          }
+        ],
+        "latestSeptemberVisible": true,
+        "septemberValueVisible": false,
+        "septemberQuantityVisible": false
       },
       "selectedCountries": 10,
       "pageErrors": []
     }
   },
-  "browser": "Chrome 153.0.8010.53"
+  "browser": "Chrome 155.0.8059.85"
 }
