@@ -12,17 +12,17 @@ https://benzkanin41-alt.github.io/durian-export-dashboard-hs081060/
 - HS code: `081060`
 - HS name จาก MOC: `081060 : ทุเรียน`
 - HS version: `2022`
-- ช่วงข้อมูล: `2021-01` ถึง `2026-09`
-- เดือนล่าสุดตาม source: `ก.ย. 2569`
+- ช่วงข้อมูล: `2021-01` ถึง `2026-10`
+- เดือนล่าสุดตาม source: `ต.ค. 2569`
 - สกุลเงิน: บาท
 - Grain หลัก: รายเดือน x ประเทศ
 
 ## Latest Snapshot
 
-- มูลค่าเดือนล่าสุด: `2,210,231,315` บาท
-- ปริมาณเดือนล่าสุด: `19,723,905` หน่วยตาม source
-- YTD มูลค่า: `151,076,800,454` บาท
-- YTD ปริมาณ: `1,235,453,178` หน่วยตาม source
+- มูลค่าเดือนล่าสุด: `1,335,270,139` บาท
+- ปริมาณเดือนล่าสุด: `10,516,805` หน่วยตาม source
+- YTD มูลค่า: `152,412,070,593` บาท
+- YTD ปริมาณ: `1,245,969,983` หน่วยตาม source
 
 ## Dashboard Features
 
@@ -38,9 +38,9 @@ https://benzkanin41-alt.github.io/durian-export-dashboard-hs081060/
 
 ## Validation
 
-- ดึงข้อมูลครบ `69` เดือน
-- มี world summary row ครบ `69` เดือน
-- รายประเทศรวม `3,130` country-month rows
+- ดึงข้อมูลครบ `70` เดือน
+- มี world summary row ครบ `70` เดือน
+- รายประเทศรวม `3,179` country-month rows
 - reconciliation max value diff = `0`
 - reconciliation max quantity diff = `0`
 - ไม่มีประเทศที่ map ทวีปไม่ได้
@@ -64,4 +64,5 @@ https://benzkanin41-alt.github.io/durian-export-dashboard-hs081060/
 
 - Source page: https://tradereport.moc.go.th/th/stat/reporthscodeexport01
 - Endpoint: `https://tradereport.moc.go.th/stat/reporthscodeexport01/result`
-- Fetched UTC: `2026-10-26T04:51:31+00:00`
+- Fetched UTC: `2026-11-27T04:39:48+00:00`
+- Refresh coverage: October 2026 retrieved from MOC. January 2021 through September 2026 retained from the previous verified release.
